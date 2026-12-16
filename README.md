@@ -1,0 +1,7 @@
+# bleu-kitchen-perfumery-one-liner
+
+Kitchen 'Blue Hour' perfume, 50g, Bleu de Chanel-inspired, public notes. 0.01g scale, ethanol-soluble oils, base: sandalwood 1.5g/3%, cedarwood 2.0g/4%, frankincense incense 1.2g/2.4%; heart: ginger 0.5g/1%, FCF grapefruit 1.0g/2%; top: FCF lemon 1.0g/2%, mint 0.3g/0.6% (concentrate 7.5g/15%). Record exact product/grade, all 7; no cold-pressed citrus. Get actual-material IFRA Category 4 leave-on docs; proceed only if blend, each % and restricted parts comply. FCF is not compliance. Add 96% perfumery ethanol 42.5g/85%, never rubbing alcohol. Cap, shake, macerate 14 days-4 weeks, dark, away from flames. Perfume-grade paper for haze only; cannot fix incompatibility. Patch-test inner elbow 24h; not a safety assessment. Avoid eyes/broken skin, stop if irritated, keep from children/flames.
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d.svg)](https://make.fun/c/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
+[![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/cassim1030/bleu-kitchen-perfumery-one-liner/rank.svg)](https://make.fun/c/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
+[![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/cassim1030/bleu-kitchen-perfumery-one-liner/reward.svg)](https://make.fun/c/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
